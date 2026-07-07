@@ -1,0 +1,74 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f7fa;
+}
+
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #4caf50, #81c784);
+}
+
+.login-card {
+  background: white;
+  width: 450px;
+  padding: 40px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.login-card h1 {
+  color: #2e7d32;
+}
+
+.subtitle {
+  color: gray;
+  margin-bottom: 30px;
+}
+
+.button-group {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.student-btn,
+.staff-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+
+  padding: 18px;
+
+  border: none;
+  border-radius: 10px;
+
+  cursor: pointer;
+
+  font-size: 18px;
+
+  transition: 0.3s;
+}
+
+.student-btn {
+  background: #4caf50;
+  color: white;
+}
+
+.student-btn:hover {
+  background: #388e3c;
+}
+
+.staff-btn {
+  background: #1976d2;
+  color: white;
+}
+
+.staff-btn:hover {
+  background: #1565c0;
+}
